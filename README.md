@@ -15,8 +15,3 @@ I’m interested in what happens when a model makes a mistake, a file is corrupt
 | 3 | [Vennela](https://github.com/SSaiSathvik/Vennela) | A local FastAPI chat assistant streams Gemma 3 through Ollama. If the 4B model times out before its first reply, the service retries with 1B. |
 | 4 | [Breast Cancer Classifier](https://github.com/SSaiSathvik/Breast-Cancer-Classifier) | Compared a Keras network with logistic regression. Both missed the same malignant sample in the 114-case test set. |
 | 5 | [Used Car Price Prediction](https://github.com/SSaiSathvik/Used-Car-Price-Prediction) | Engineered vehicle features for linear regression. Mean absolute error fell from $7,214 to $1,450 against a median-price baseline on 161 historical examples. |
-
-## Other repositories
-
-6. [saisathvik_](https://github.com/SSaiSathvik/saisathvik_)
-7. sathvik (private)
