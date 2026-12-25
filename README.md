@@ -34,7 +34,7 @@ Our review examines how data quality, computational cost and interpretability af
 ## Achievement
 
 **Winner, Dazzel coding competition** · Cynosure 2K24
-
+**Won the IoT workshop coding competition at YANTRA 2K24, JNTUA College of Engineering.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/saisathvik-suragani-8b781a27b) · [saisathviksuragani24@gmail.com](mailto:saisathviksuragani24@gmail.com)
