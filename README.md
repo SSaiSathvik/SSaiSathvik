@@ -1,41 +1,49 @@
 # Sai Sathvik Suragani
 
-I build machine learning models and systems software in Python and C. I’m especially interested in how software handles difficult cases, from a corrupted archive to an AI model that stops responding.
+I build software in Python and C. My projects include a lossless file compressor, a local AI assistant and a deep learning model for melanoma skin cancer prediction.
 
 **B.Tech in Computer Science and Engineering, 2026** · YSR Engineering College of Yogi Vemana University  
 Open to entry-level roles in software engineering, machine learning and data science.
 
-## Technical skills
-
-| | Tools and languages |
-|---|---|
-| ⌨️ Programming | Python · C17 · SQL |
-| 🧠 Machine learning | TensorFlow · Keras · scikit-learn · Ollama |
-| 📊 Data analysis | NumPy · pandas · Matplotlib |
-| 🧪 Development and testing | Git · GitHub Actions · pytest · GCC |
-
 ## Featured projects
 
-| Project | What I explored | See it in action |
+| Project | What I built | Explore |
 |---|---|---|
-| **[BitPack](https://github.com/SSaiSathvik/BitPack)** | Built a C17 compressor that chooses Huffman coding, run-length encoding or raw storage per 32 KiB block. Verified recovery and error handling with 158 checks. | [Terminal demo](https://github.com/SSaiSathvik/BitPack#from-file-to-archive-and-back) |
-| **[Vennela](https://github.com/SSaiSathvik/Vennela)** | Tested how a local AI assistant retries with a smaller Gemma model before any text arrives and avoids mixing replies after a partial answer. | [Fallback demo](https://github.com/SSaiSathvik/Vennela#watch-the-fallback) |
-| **[Melanoma Detection](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet)** | EfficientNet-B1 scored **84.5% accuracy** on an external PH² test. | [Test results and limitations](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet) |
-| [Breast Cancer Classifier](https://github.com/SSaiSathvik/Breast-Cancer-Classifier) | Evaluated a Keras network with five-fold cross-validation and measured how shuffling individual features affected ROC AUC. | [Fold results](https://github.com/SSaiSathvik/Breast-Cancer-Classifier#five-fold-cross-validation) |
-| [Used Car Price Prediction](https://github.com/SSaiSathvik/Used-Car-Price-Prediction) | Used vehicle configuration, mileage and equipment to estimate historical prices. Linear regression reduced mean absolute error by 80% against the median baseline. | [Try the estimator](https://ssaisathvik.github.io/Used-Car-Price-Prediction/) |
+| **[BitPack](https://github.com/SSaiSathvik/BitPack)** | A C17 compressor that picks the smallest encoding for each 32 KiB block. Its 158 automated checks cover lossless recovery, malformed archives and overwrite protection. | [Terminal demo](https://github.com/SSaiSathvik/BitPack#from-file-to-archive-and-back) |
+| **[Vennela](https://github.com/SSaiSathvik/Vennela)** | A local AI assistant built with FastAPI and Ollama. If Gemma 3 4B times out before sending any text, Vennela retries with Gemma 3 1B. | [Fallback demo](https://github.com/SSaiSathvik/Vennela#watch-the-fallback) |
+| **[Melanoma Detection](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet)** | An EfficientNet-B1 classifier trained on ISIC 2019. On 200 external PH² images, it achieved 84.5% overall accuracy and 69.69% balanced accuracy. | [Results and limitations](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet) |
 
-## Research and publications
+## Internship projects
 
-**[Advancements in Skin Cancer Detection: A Critical Study](https://doi.org/10.38124/ijisrt/26feb510)** · [Read the paper](https://ijisrt.com/assets/upload/files/IJISRT26FEB510.pdf)  
-Co-author · International Journal of Innovative Science and Research Technology · Vol. 11, Issue 2 · February 2026
+**[Real-time Face and Eye Detection](https://github.com/SSaiSathvik/Face-and-Eye-Detection)** · AI/ML Intern at INNOVATE by HEXAIND · Dec 2025 – Apr 2026  
+I used OpenCV Haar cascades to locate faces in webcam frames, then searched each face for eyes and smiles. [Compare detections at two resolutions](https://github.com/SSaiSathvik/Face-and-Eye-Detection#what-changes-when-you-resize-a-photo).
 
-Our review examines how data quality, computational cost and interpretability affect the comparison of traditional machine learning and deep learning methods for skin cancer detection.
+**[Breast Cancer Classifier](https://github.com/SSaiSathvik/Breast-Cancer-Classifier)** · Machine Learning Intern at Internship Studio · May – Aug 2024  
+I compared a Keras neural network with logistic regression on the same diagnostic samples. The network classified 113 of 114 held-out samples correctly. [See five-fold validation results](https://github.com/SSaiSathvik/Breast-Cancer-Classifier#five-fold-cross-validation).
+
+**[Used Car Price Prediction](https://github.com/SSaiSathvik/Used-Car-Price-Prediction)** · AI/ML Intern at InternPe · Apr – May 2024  
+I used linear regression to estimate historical car prices. On 161 test cars, mean absolute error fell from $7,214 for the median baseline to $1,450. [Try the estimator](https://ssaisathvik.github.io/Used-Car-Price-Prediction/).
+
+## Technical skills
+
+- **Programming and databases** · Python, C17, SQL, MySQL
+- **Machine learning and computer vision** · TensorFlow, Keras, scikit-learn, OpenCV
+- **Data analysis** · NumPy, pandas, Matplotlib
+- **Development and testing** · FastAPI, Ollama, Git, GitHub Actions, pytest, GCC
 
 ## Achievements
 
-- **Winner, Dazzel coding competition** · Cynosure 2K24
+- **Winner, Dazzle Coding** · Code debugging competition at Cynosure 2K24, Sri Venkateswara University
 - **Winner, IoT workshop coding competition** · YANTRA 2K24, JNTUA College of Engineering
+- **Finalist, HACKADEMIA 2K24** · 24-hour national hackathon at Narayana Engineering College, Nellore
+
+## Publication
+
+**[Advancements in Skin Cancer Detection: A Critical Study](https://doi.org/10.38124/ijisrt/26feb510)** · [Read the paper](https://ijisrt.com/assets/upload/files/IJISRT26FEB510.pdf)  
+International Journal of Innovative Science and Research Technology · Vol. 11, Issue 2 · February 2026
+
+Our review examines how data quality, computational cost and interpretability affect the comparison of traditional machine learning and deep learning methods for skin cancer detection.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/saisathvik-suragani-8b781a27b) · [saisathviksuragani24@gmail.com](mailto:saisathviksuragani24@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/saisathviksuragani/) · [saisathviksuragani24@gmail.com](mailto:saisathviksuragani24@gmail.com)
