@@ -15,11 +15,11 @@ Open to entry-level roles in software engineering, machine learning and data sci
 
 ## Internship projects
 
-| Project | What I built | Explore |
-|---|---|---|
-| **[Real-time Face and Eye Detection](https://github.com/SSaiSathvik/Face-and-Eye-Detection)**<br>AI/ML Intern at INNOVATE by HEXAIND<br>Dec 2025 – Apr 2026 | I used OpenCV Haar cascades to locate faces in webcam frames, then searched each face for eyes and smiles. | [Compare resolutions](https://github.com/SSaiSathvik/Face-and-Eye-Detection#what-changes-when-you-resize-a-photo) |
-| **[Breast Cancer Classifier](https://github.com/SSaiSathvik/Breast-Cancer-Classifier)**<br>Machine Learning Intern at Internship Studio<br>May – Aug 2024 | I compared a Keras neural network with logistic regression on the same diagnostic samples. The network classified 113 of 114 held-out samples correctly. | [Validation results](https://github.com/SSaiSathvik/Breast-Cancer-Classifier#five-fold-cross-validation) |
-| **[Used Car Price Prediction](https://github.com/SSaiSathvik/Used-Car-Price-Prediction)**<br>AI/ML Intern at InternPe<br>Apr – May 2024 | I used linear regression to estimate historical car prices. On 161 test cars, mean absolute error fell from $7,214 for the median baseline to $1,450. | [Try the estimator](https://ssaisathvik.github.io/Used-Car-Price-Prediction/) |
+| Project | Internship details | What I built | Explore |
+|---|---|---|---|
+| **[Real-time Face and Eye Detection](https://github.com/SSaiSathvik/Face-and-Eye-Detection)** | **INNOVATE by HEXAIND**<br>AI/ML Intern<br>Dec 2025 – Apr 2026 | I used OpenCV Haar cascades to locate faces in webcam frames, then searched each face for eyes and smiles. | [Compare resolutions](https://github.com/SSaiSathvik/Face-and-Eye-Detection#what-changes-when-you-resize-a-photo) |
+| **[Breast Cancer Classifier](https://github.com/SSaiSathvik/Breast-Cancer-Classifier)** | **Internship Studio**<br>Machine Learning Intern<br>May – Aug 2024 | I compared a Keras neural network with logistic regression on the same diagnostic samples. The network classified 113 of 114 held-out samples correctly. | [Validation results](https://github.com/SSaiSathvik/Breast-Cancer-Classifier#five-fold-cross-validation) |
+| **[Used Car Price Prediction](https://github.com/SSaiSathvik/Used-Car-Price-Prediction)** | **InternPe**<br>AI/ML Intern<br>Apr – May 2024 | I used linear regression to estimate historical car prices. On 161 test cars, mean absolute error fell from $7,214 for the median baseline to $1,450. | [Try the estimator](https://ssaisathvik.github.io/Used-Car-Price-Prediction/) |
 
 ## Technical skills
 
