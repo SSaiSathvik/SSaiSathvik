@@ -22,7 +22,7 @@ Open to entry-level roles in software engineering, machine learning and data sci
 |---|---|---|
 | **[BitPack](https://github.com/SSaiSathvik/BitPack)** | A C17 compressor that picks the smallest encoding for each 32 KiB block. Its 158 automated checks cover lossless recovery, malformed archives and overwrite protection. | [Compress a file](https://ssaisathvik.github.io/#bitpack) · [Terminal demo](https://github.com/SSaiSathvik/BitPack#from-file-to-archive-and-back) |
 | **[Vennela](https://github.com/SSaiSathvik/Vennela)** | A local AI assistant built with FastAPI and Ollama. If Gemma 3 4B times out before sending any text, Vennela retries with Gemma 3 1B. | [Chat simulation](https://ssaisathvik.github.io/#vennela) · [Fallback demo](https://github.com/SSaiSathvik/Vennela#watch-the-fallback) |
-| **[Melanoma Detection](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet)** | On PH², EfficientNet-B1 achieved **45% melanoma sensitivity** and **69.7% balanced accuracy**. Sensitivity fell from 84.1% on ISIC 2019 validation data. It missed 22 of 40 melanomas. | [Results and limitations](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet) |
+| **[Melanoma Detection](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet)** | Compared EfficientNet-B0, B1 and B2 on ISIC 2019. B1 achieved **83.06% accuracy** and **84.1% melanoma sensitivity** on 4,357 validation images. | [Results and limitations](https://github.com/SSaiSathvik/Melanoma-Detection-EfficientNet) |
 
 ## Internship projects
 
